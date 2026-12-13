@@ -12,7 +12,7 @@
     "yew",
     "webassembly"
   ],
-  "website": "https://hemipad.herokuapp.com",
+  "website": "https://hemipad.onrender.com",
   "success_url": "/",
   "stack": "heroku-24",
   "buildpacks": [
